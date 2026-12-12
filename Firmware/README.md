@@ -10,7 +10,7 @@ Before uploading the firmware, ensure the following settings are configured in t
 - **Partition Scheme:** No FS 4MB (2MB APP x2)
 - **Erase All Flash Before Sketch Upload:** Enabled (Yes)
 
-**Important:** The partition scheme is configured for the ESP32 board using the 4MB flash chip. Selecting a different partition scheme may cause upload issues or prevent the firmware from operating correctly. This is also only relevant if you purchased the exact chip from the BOM. Otherwise make the changes necessary for your board.
+**Important:** The partition scheme is configured for the ESP32 board using the 4MB flash chip. Selecting a different partition scheme may cause upload issues or prevent the firmware from operating correctly. This is also only relevant if you purchased the exact chip from the Hardware readme. Otherwise make the changes necessary for your board.
 
 ## Asset Credits & Acknowledgements
 
