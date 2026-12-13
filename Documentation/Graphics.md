@@ -101,7 +101,7 @@ Add the include statement for the new `.h' file underneath the others.
 #include "ball.h"
 ```
 
-**Important:** Make sure the filename, including capital letters, matches the name of your tab exactly.
+**Important:** Make sure the filename, including capital letters, matches the name of your tab exactly and that there are no duplicates.
 
 ## 6. Display Your Graphic
 
