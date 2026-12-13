@@ -119,7 +119,7 @@ For example:
 extern const uint8_t new_raw[];     extern const size_t new_raw_length;
 ```
 
-Open the `Assets.cpp' tab in the Arduino IDE.
+Open the `Assets.cpp` tab in the Arduino IDE.
 
 Add an include statement for your new sound underneath the others.
 
@@ -129,7 +129,7 @@ Add an include statement for your new sound underneath the others.
 
 If you want the sound to play in the Audio Test.
 
-Open the `AudioTest.cpp' tab in the Arduino IDE.
+Open the `AudioTest.cpp` tab in the Arduino IDE.
 
 Find the section below and add a new line copying the details exactly, except for the name.
 
