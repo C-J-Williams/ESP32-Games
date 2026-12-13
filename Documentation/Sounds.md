@@ -142,6 +142,7 @@ static const Clip clips[] = {
     { "Power",   power_raw,   power_raw_length   },
     { "Sad",     sad_raw,     sad_raw_length     },
     { "Win",     win_raw,     win_raw_length     }
+    { "new",     new_raw,     new_raw_length     }
 };
 ```
 
