@@ -280,7 +280,7 @@ I used JST connectors on both the battery and the USB leads. That way the board 
 
 <p>
 <img src="../Images/Construction/24-front-with-buttons.jpg" width="49%">
-<img src="../Images/Construction/25-esp32-installed.jpg" width="49%">
+<img src="../Images/Construction/39-finished-board-wired.jpg" width="49%">
 </p>
 
 *Designed and built by Cameron Williams. github.com/C-J-Williams/ESP32-Games*
