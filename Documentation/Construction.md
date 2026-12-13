@@ -194,7 +194,7 @@ The ESP32 goes on the same side as the amplifier and the BMS. **Check that every
 ![ESP32 installed](../Images/Construction/25-esp32-installed.jpg)
 
 1. On the front, solder the four pins that sit **outside** the LCD outline. Then solder the bottom two pins **inside** the LCD outline. This holds the ESP32 in place.
-2. With **strong** flush cutters, trim the ESP32 pins on the front as low as you can. Leave enough pin to solder to, but keep it short enough that the screen won't sit on the pins. Solder the rest of the pins.
+2. With **strong** flush cutters, trim the ESP32 pins on the front as low as you can. Leave enough pin to solder to, but keep it short enough that the screen won't sit on the pins. Solder the rest of the pins. The photos miss this step but don't forget to solder them all once trimmed.
 3. Trim the long pins sticking up from the BMS and the amplifier too.
 
 > ⚠️ Don't use your normal electronics cutters. These pins are strong enough to wreck them.
