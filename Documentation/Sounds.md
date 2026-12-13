@@ -107,23 +107,47 @@ For example, if your sound effect is called `coin`:
 
 Make sure you use the same name consistently throughout the template and when playing the sound.
 
-## 5. Include the Sound in AudioAssets.h
+## 5. Include the Sound
 
 Open the `AudioAssets.h` tab in Arduino IDE.
 
-Add an include statement for your new sound file underneath the other sound files that are already included.
+Add an extern statement for your new sound file underneath the other sound files that are already included.
 
 For example:
 
 ```cpp
-#include "win.h"
-
-#include "newsound.h"
+extern const uint8_t new_raw[];     extern const size_t new_raw_length;
 ```
 
-Replace `newsound.h` with the actual filename of your sound.
+Open the `Assets.cpp' tab in the Arduino IDE.
 
-**Important:** The filename, including capital letters and the `.h` extension, must match the Arduino tab exactly.
+Add an include statement for your new sound underneath the others.
+
+```cpp
+#include "new.h"
+```
+
+If you want the sound to play in the Audio Test.
+
+Open the `AudioTest.cpp' tab in the Arduino IDE.
+
+Find the section below and add a new line copying the details exactly, except for the name.
+
+```cpp
+static const Clip clips[] = {
+    { "Coin",    coin_raw,    coin_raw_length    },
+    { "Explode", explode_raw, explode_raw_length },
+    { "Hit",     hit_raw,     hit_raw_length     },
+    { "Jump",    jump_raw,    jump_raw_length    },
+    { "Power",   power_raw,   power_raw_length   },
+    { "Sad",     sad_raw,     sad_raw_length     },
+    { "Win",     win_raw,     win_raw_length     }
+};
+```
+
+Replace `new.h` with the actual filename of your sound.
+
+**Important:** The filename, including capital letters and the `.h` extension, must match the Arduino tab exactly and can not be duplicated.
 
 ## 6. Play Your Sound
 
