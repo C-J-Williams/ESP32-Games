@@ -279,7 +279,7 @@ I used JST connectors on both the battery and the USB leads. That way the board 
 ## Finished board
 
 <p>
-<img src="../Images/Construction/24-front-with-buttons.jpg" width="49%">
+<img src="../Images/Construction/40-finished-board-front.jpg" width="49%">
 <img src="../Images/Construction/39-finished-board-wired.jpg" width="49%">
 </p>
 
