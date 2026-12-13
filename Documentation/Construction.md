@@ -56,7 +56,7 @@ The PCB components below match the [BOM](../PCB/BOM_Games_Machine_2026-11-23.csv
 | 1 | 2-cell BMS / USB-C charger module | |
 | 1 | PSP-1000 joystick | |
 | 1 | Small speaker with leads | |
-| 4 | Single male pin headers | For the BMS corners. The amplifier's two speaker pins are also single headers. |
+| 6 | Single male pin headers | For the BMS corners. The amplifier's two speaker pins are also single headers. |
 | 1 | 2S (7.4 V) LiPo, 1000 mAh | With power lead and balance lead |
 | 1 | Panel-mount USB-C socket with leads | For charging |
 | — | JST connectors and hook-up wire | Red/blue/black/yellow wire for the joystick |
