@@ -141,7 +141,7 @@ static const Clip clips[] = {
     { "Jump",    jump_raw,    jump_raw_length    },
     { "Power",   power_raw,   power_raw_length   },
     { "Sad",     sad_raw,     sad_raw_length     },
-    { "Win",     win_raw,     win_raw_length     }
+    { "Win",     win_raw,     win_raw_length     },
     { "new",     new_raw,     new_raw_length     }
 };
 ```
