@@ -14,8 +14,9 @@ The following components were used in the development and construction of this p
 | ESP32-WROOM-32 Development Board | Main microcontroller responsible for running the games and managing the hardware. |
 | 2.0-inch TFT Display | SPI colour display, 240 × 320 resolution, using the ST7789 controller. |
 | MAX98357 Audio Amplifier | I2S digital audio amplifier for sound output. |
-| 2 Cell BMS Charger | Charges LiPo battery with 2 cells. |
 | 23mm 8ohm 2 w speaker | |
+| 2 Cell BMS Charger | Charges LiPo battery with 2 cells. |
+| 7.4v 1000mah Lipo | 782642 size. |
 
 
 ## Component Suppliers
@@ -30,6 +31,7 @@ These are not exclusive suppliers. The components, or equivalent alternatives, a
 - **MAX98357 I2S Audio Amplifier** – [AliExpress](https://www.aliexpress.com/item/1005007003802663.html)
 - **23mm 8ohm 2w speaker** - [AliExpress](https://www.aliexpress.com/item/1005006056014552.html)
 - **2 Cell BMS Charger** - [AliExpress](https://www.aliexpress.com/item/1005004846748321.html)
+- **7.4v 1000mah Lipo** - [AliExpress](https://www.aliexpress.com/item/1005004661697916.html)
 
 *Product listings, availability and pricing may change over time. Always check the component specifications before purchasing.*
 
