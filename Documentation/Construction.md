@@ -259,7 +259,7 @@ Push the speaker wires into the **Speaker** holes from the LCD side and solder t
 
 ### 17. First test ✅
 
-At this point everything should work **except charging and battery power**. Power the board through the ESP32's USB port, flash the firmware, and check the screen, buttons, joystick and sound.
+At this point everything should work **except charging and battery power**. Power the board through the ESP32's USB port, flash the firmware, and check the screen, buttons, joystick and sound. The included firmware has a hardware test mode that checks the buttons and joystick, an audio test mode that tests the sound and a sprite test mode that simply displays the included sprites. These test modes can all be found in the System menu on the LCD.
 
 ### 18. Battery and charging
 
