@@ -8,6 +8,11 @@ The guides cover hardware selection, creating game graphics and producing sound 
 
 ## Documentation Guides
 
+### Construction Guide
+**[Construction.md](Construction.md)**
+
+Step-by-step instructions for assembling the Games Machine PCB, with photos of every stage. It covers soldering the SMD parts, fitting the modules, mounting the screen, wiring the joystick and speaker, and connecting the battery.
+
 ### 1. Hardware
 **[Hardware.md](Hardware.md)**
 

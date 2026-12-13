@@ -21,5 +21,8 @@ The hardware has been designed specifically for the project while the software i
 - Various components `see the BOM`
 - Hook-up wire
 
+### Building It
+Full step-by-step assembly instructions with photos are in the **[Construction Guide](Documentation/Construction.md)**.
+
 
 This is the final version of the code but it will continue to evolve as new games, hardware features and software capabilities are developed.
