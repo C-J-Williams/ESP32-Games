@@ -30,7 +30,8 @@ A guide to creating and preparing sound effects for the Games Machine.
 Covers audio editing, converting sound files into suitable formats and incorporating sounds into the ESP32 firmware.
 
 ### 4. Partitions
-**[Partitions.csv](Partitions.csv)**
+**[Partitions.csv](partitions.csv)**
+
 This is the partition map if you are using the 16MB ESP32. Simply place it in the folder with the firmware and in the Arduino IDE choose the Custom Partition option. If you are not using the 16MB ESP32 placing the file in your firmware folder will stop the IDE from compiling.
 
 ---
