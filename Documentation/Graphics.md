@@ -80,17 +80,25 @@ For example:
 
 Keep these names consistent throughout your project.
 
-## 5. Include the New Graphic in Sprites.h
+## 5. Include the New Graphic
 
 Open the `Sprites.h` tab in Arduino IDE.
 
-Add an include statement for the new `.h` file underneath the other graphics that are already included.
+Add the extern statement for the new `.h` file underneath the other graphics that are already included.
 
 For example:
 
 ```cpp
-#include "snakeHead.h"
-#include "games_title.h"
+extern const unsigned short ball[];
+```
+
+
+Then open the `Assets.h' tab in the Arduino IDE.
+
+Add the include statement for the new `.h' file underneath the others.
+
+```cpp
+#include "ball.h"
 ```
 
 **Important:** Make sure the filename, including capital letters, matches the name of your tab exactly.
