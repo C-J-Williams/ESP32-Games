@@ -15,6 +15,7 @@ The hardware has been designed specifically for the project while the software i
 - ESP32-WROOM-32E Series Modules N16R2 `if wanted, needs to replace the N4XX module`
 - 2.0 inch TFT screen SPI 240x320 ST7789
 - MAX98357 Audio amplifier
+- 23mm 8ohm 2w speaker
 - PSP-1000 joystick
 - 2 cell BMS
 - Custom PCB
